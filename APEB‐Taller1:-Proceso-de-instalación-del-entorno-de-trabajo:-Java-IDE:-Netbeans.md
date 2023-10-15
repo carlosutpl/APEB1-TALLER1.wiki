@@ -44,7 +44,8 @@ Seleccionamos **Sistema/Acerca de/Configuraciòn avanzada del sistema **
 ![SISTEMA :D ](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_system.png)
 
 
-Dentro de la configuraciòn del sistema, abrimos las variables de entorno.
+Dentro de la configuraciòn del sistema, abrimos las variables de entorno, luego en las variables del sistema seleccionamos la carpeta "PATH"
+
 Seleccionamos nuevo, copiamos la ruta de la carpeta bin que tenemos seleccionada y aceptamos
 
 
@@ -71,3 +72,37 @@ Dentro, escribimos el siguiente comando: **java --version.**
 Si java y el JDK se instalaron correctamente, nos mostrarà la versiòn actual:
 
 ![java cmd](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_java_installer.png)
+-----------------------------------------------------
+## 6. Descargar e instalar Netbeans para windows.
+
+Nos dirigimos a la [pàgina oficial de netbeans](https://netbeans.apache.org/download/nb19/index.html) y descargamos la versiòn màs reciente con el instalador para la versiòn de Windows 10.
+
+
+![](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_net_benas.png)
+
+
+Luego, ejecutamos el archivo instalador y seguimos los pasos de la instalaciòn. En la parte de ubicaciòn podemos dejar todo por defecto
+
+![paths](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_paths.png)
+
+Una vez instalado netbeans, lo abrimos y seleccionamos en **crear nuevo proyecto**:
+
+![new project](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_new_netbeans.png)
+
+Seleccionamos la opciòn de **Java with Ant** y despuès en **Java application: **
+
+![Config netbeans](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_netbenas_config.png)
+
+-----------------------------------------------------
+**7. Crear un hola mundo.**
+
+Finalmente, dentro de nuestro mètodo main, introducimos la siguiente lìnea de còdigo: **System.out.println("Hola mundo");**
+
+![holamundo](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_run_holamndo.png)
+
+Damos click derecho en nuestra àrea de trabajo y seleccionamos >> **Run file**
+
+Nuestro programa se ejecutarà, mostrando nuestro hola mundo:
+
+![success](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_success.png)
+
