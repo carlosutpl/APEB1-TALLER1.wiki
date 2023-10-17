@@ -39,7 +39,7 @@ Una vez dentro, copiamos la ruta de la carpeta. **(Ctrl + V)**
 
 Luego, abrimos la configuraciòn del sistema. (Buscar configuraciòn en el buscador y abrir el programa). 
 
-Seleccionamos **Sistema/Acerca de/Configuraciòn avanzada del sistema **
+Seleccionamos **Sistema/Acerca de/Configuraciòn avanzada del sistema**
 
 ![SISTEMA :D ](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_system.png)
 
@@ -96,7 +96,7 @@ Seleccionamos la opciòn de **Java with Ant** y despuès en **Java application: 
 -----------------------------------------------------
 **7. Crear un hola mundo.**
 
-Finalmente, dentro de nuestro mètodo main, introducimos la siguiente lìnea de còdigo: **System.out.println("Hola mundo");**
+Finalmente, una vez nuestro proyecto se haya creado, se nos abrirá nuestra clase, dentro de nuestro **método main**, introducimos la siguiente línea de còdigo: **System.out.println("Hola mundo");**
 
 ![holamundo](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_run_holamndo.png)
 
@@ -105,4 +105,7 @@ Damos click derecho en nuestra àrea de trabajo y seleccionamos >> **Run file**
 Nuestro programa se ejecutarà, mostrando nuestro hola mundo:
 
 ![success](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_success.png)
+
+
+
 
