@@ -89,7 +89,7 @@ Una vez instalado netbeans, lo abrimos y seleccionamos en **crear nuevo proyecto
 
 ![new project](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_new_netbeans.png)
 
-Seleccionamos la opciòn de **Java with Ant** y despuès en **Java application: **
+Seleccionamos la opciòn de **Java with Ant** y despuès en **Java application:**
 
 ![Config netbeans](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_netbenas_config.png)
 
