@@ -1,5 +1,16 @@
 ## En este documento, mostraré paso a paso el proceso de clonación de mi proyecto de github hacia mi almacenamiento local una vez instalado git. Después trabajaremos en ese proyecto y subiremos los cambios a la nube.
 
+## DATOS ACADÉMICOS
+ 
+### Asignatura: Introducción a la programación
+
+### Estudiante: Carlos Sánchez
+
+### Curso: 1ro "C"
+
+-------------------------------------------------
+
+
 ### Antes de empezar a trabajar, configuré mi usuario y contraseña en git.
 
 ![user and mail](https://github.com/carlosutpl/APEB1-TALLER1/blob/main/img_config_user.png)
